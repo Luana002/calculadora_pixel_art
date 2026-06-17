@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div id="calculator-container">
+        <img src="./images/display/calculadoraPixel.png" id="calculatorScreen" alt="molde da calculadora">
+        
+        <div id="screen">
+            <span id="calculation">0</span>
+        </div>
+
+        <div id="buttons-container">
+
+            <button class="buttons" id="btn-clear" onclick="clearScreen()">
+                <img src="./images/buttons/botaoApagar.png" alt="Botão C de apagar">
+            </button>
+            <button class="buttons" id="btn-percentage" onclick="insert('%')">
+                <img src="./images/buttons/botaoPorcentagem.png" alt="Botão de porcentagem">
+            </button>
+            <button class="buttons" id="btn-division" onclick="insert('/')">
+                <img src="./images/buttons/botaoDividir.png" alt="Botão de dividir">
+            </button>
+
+            <button class="buttons" id="btn-seven" onclick="insert('7')">
+                <img src="./images/numbers/botaoSete.png" alt="Botão 7">
+            </button>
+            <button class="buttons" id="btn-eight" onclick="insert('8')">
+                <img src="./images/numbers/botaoOito.png" alt="Botão 8">
+            </button>
+            <button class="buttons" id="btn-nine" onclick="insert('9')">
+                <img src="./images/numbers/botaoNove.png" alt="Botão 9">
+            </button>
+            <button class="buttons" id="btn-multiplication" onclick="insert('*')">
+                <img src="./images/buttons/botaoMultiplicar.png" alt="Botão multiplicar">
+            </button>
+
+            <button class="buttons" id="btn-four" onclick="insert('4')">
+                <img src="./images/numbers/botaoQuatro.png" alt="Botão 4">
+            </button>
+            <button class="buttons" id="btn-five" onclick="insert('5')">
+                <img src="./images/numbers/botaoCinco.png" alt="Botão 5">
+            </button>
+            <button class="buttons" id="btn-six" onclick="insert('6')">
+                <img src="./images/numbers/botaoSeis.png" alt="Botão 6">
+            </button>
+            <button class="buttons" id="btn-subtraction" onclick="insert('-')">
+                <img src="./images/buttons/botaoSubtracao.png" alt="Botão subtração">
+            </button>
+
+            <button class="buttons" id="btn-one" onclick="insert('1')">
+                <img src="./images/numbers/botaoUm.png" alt="Botão 1">
+            </button>
+            <button class="buttons" id="btn-two" onclick="insert('2')">
+                <img src="./images/numbers/botaoDois.png" alt="Botão 2">
+            </button>
+            <button class="buttons" id="btn-three" onclick="insert('3')">
+                <img src="./images/numbers/botaoTres.png" alt="Botão 3 ">
+            </button>
+            <button class="buttons" id="btn-plus" onclick="insert('+')">
+                <img src="./images/buttons/botaoSoma.png" alt="Botão soma">
+            </button>
+
+            <button class="buttons" id="btn-zero" onclick="insert('0')">
+                <img src="./images/numbers/botaoZero.png" alt="Botão 0">
+            </button>
+            <button class="buttons" id="btn-decimal" onclick="insert('.')">
+                <img src="./images/buttons/botaoDecimal.png" alt="Botão ponto">
+            </button>
+            <button class="buttons" id="btn-equals" onclick="calculate()">
+                <img src="./images/buttons/botaoIgual.png" alt="Botão igual">
+            </button>
+        </div>
+
+    </div>
+
+    <button id="themeBtn" onclick="toggleTheme()">Dark Mode 🌘</button>
+
+<script src="./js/script.js"></script>
+</body>
+</html>
