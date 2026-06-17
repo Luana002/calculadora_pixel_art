@@ -38,11 +38,7 @@ Este projeto foi desenvolvido com os seguintes objetivos:
 
 ## Demonstração
 
-> Adicione aqui uma captura de tela ou GIF da aplicação.
-
-```md
 ![Preview do Projeto](./images/display/CapturaDeTela.png)
-```
 
 ---
 
